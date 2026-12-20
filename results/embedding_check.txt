@@ -1,0 +1,6 @@
+어휘 수: 27,476
+surge: jump(0.89), rise(0.86), gain(0.84), climb(0.83), tumble(0.79), drop(0.77), decline(0.75), fell(0.72), dip(0.71), spike(0.68)
+fall: plunge(0.72), spike(0.71), slide(0.71), decline(0.71), drop(0.70), rebound(0.67), sink(0.67), slump(0.65), bounce(0.65), dip(0.64)
+earnings: quarterly(0.64), revenue(0.61), daktronics(0.61), bell(0.61), q(0.61), result(0.59), dakt(0.59), estimate(0.59), rli(0.59), avnt(0.59)
+chip: processor(0.78), microprocessor(0.75), nanometer(0.74), semiconductor(0.72), chipmakers(0.72), fabless(0.72), intel(0.72), kunlun(0.71), socs(0.71), gpus(0.71)
+export: import(0.81), tariff(0.63), embargo(0.63), china(0.62), exporter(0.62), domestic(0.62), soybean(0.61), government(0.61), importer(0.60), devaluation(0.60)
